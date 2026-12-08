@@ -283,12 +283,9 @@ function Viewer({ data, units, updatedAt, unitsError }: { data: ProjectData; uni
   };
 
   const fullscreen = () => {
-    try {
-      if (document.fullscreenElement) document.exitFullscreen();
-      else document.documentElement.requestFullscreen();
-    } catch {
-      /* not allowed in this frame */
-    }
+    // may be refused inside embedded frames; that is fine
+    const req = document.fullscreenElement ? document.exitFullscreen?.() : document.documentElement.requestFullscreen?.();
+    req?.catch(() => undefined);
   };
 
   return (
