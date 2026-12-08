@@ -1,0 +1,711 @@
+{
+  "schemaVersion": 1,
+  "id": "demo",
+  "name": "Palm Grove",
+  "tagline": "A demo community by Visense Studio",
+  "developer": "Demo Developments",
+  "demo": true,
+  "currency": "AED",
+  "areaUnit": "sqm",
+  "locale": "en-GB",
+  "brand": {
+    "accent": "#C8A46A",
+    "logoText": "PALM GROVE"
+  },
+  "masterplan": {
+    "frameCount": 36,
+    "frameWidth": 1920,
+    "frameHeight": 1080,
+    "hi": "frames/hi/{i}.jpg",
+    "lo": "frames/lo/{i}.jpg",
+    "startFrame": 4,
+    "pixelsPerFrame": 14,
+    "overlays": "overlays.json",
+    "northAtFrame0": 45
+  },
+  "phases": [
+    {
+      "id": "P1",
+      "name": "Grove Residences",
+      "status": "selling",
+      "color": "#3FA7A0",
+      "description": "Six mid-rise residential buildings around a private pool garden."
+    },
+    {
+      "id": "P2",
+      "name": "Palm Villas",
+      "status": "selling",
+      "color": "#D9A441",
+      "description": "Fifty-two 4 and 5 bedroom villas with private gardens."
+    },
+    {
+      "id": "P3",
+      "name": "Lagoon Towers",
+      "status": "coming-soon",
+      "color": "#8C7BD1",
+      "description": "Two landmark towers on the lagoon. Registration of interest is open."
+    }
+  ],
+  "buildings": [
+    {
+      "id": "B01",
+      "name": "Building 1",
+      "phase": "P1",
+      "kind": "apartments",
+      "floors": 9,
+      "floorLabels": {
+        "0": "G"
+      },
+      "plates": [
+        {
+          "floors": [
+            1,
+            7
+          ],
+          "image": "plans/plate-typical.svg",
+          "width": 1120,
+          "height": 480,
+          "positions": {
+            "01": "M40 40H420V220.0H40Z",
+            "02": "M420 40H640V220.0H420Z",
+            "03": "M760 40H1080V220.0H760Z",
+            "04": "M40 260.0H360V440.0H40Z",
+            "05": "M360 260.0H640V440.0H360Z",
+            "06": "M760 260.0H1080V440.0H760Z"
+          }
+        },
+        {
+          "floors": [
+            8,
+            8
+          ],
+          "image": "plans/plate-penthouse.svg",
+          "width": 1120,
+          "height": 480,
+          "positions": {
+            "A": "M40 40H640V440.0H40Z",
+            "B": "M760 40H1080V440.0H760Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "name": "Building 2",
+      "phase": "P1",
+      "kind": "apartments",
+      "floors": 11,
+      "floorLabels": {
+        "0": "G"
+      },
+      "plates": [
+        {
+          "floors": [
+            1,
+            9
+          ],
+          "image": "plans/plate-typical.svg",
+          "width": 1120,
+          "height": 480,
+          "positions": {
+            "01": "M40 40H420V220.0H40Z",
+            "02": "M420 40H640V220.0H420Z",
+            "03": "M760 40H1080V220.0H760Z",
+            "04": "M40 260.0H360V440.0H40Z",
+            "05": "M360 260.0H640V440.0H360Z",
+            "06": "M760 260.0H1080V440.0H760Z"
+          }
+        },
+        {
+          "floors": [
+            10,
+            10
+          ],
+          "image": "plans/plate-penthouse.svg",
+          "width": 1120,
+          "height": 480,
+          "positions": {
+            "A": "M40 40H640V440.0H40Z",
+            "B": "M760 40H1080V440.0H760Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "name": "Building 3",
+      "phase": "P1",
+      "kind": "apartments",
+      "floors": 9,
+      "floorLabels": {
+        "0": "G"
+      },
+      "plates": [
+        {
+          "floors": [
+            1,
+            7
+          ],
+          "image": "plans/plate-typical.svg",
+          "width": 1120,
+          "height": 480,
+          "positions": {
+            "01": "M40 40H420V220.0H40Z",
+            "02": "M420 40H640V220.0H420Z",
+            "03": "M760 40H1080V220.0H760Z",
+            "04": "M40 260.0H360V440.0H40Z",
+            "05": "M360 260.0H640V440.0H360Z",
+            "06": "M760 260.0H1080V440.0H760Z"
+          }
+        },
+        {
+          "floors": [
+            8,
+            8
+          ],
+          "image": "plans/plate-penthouse.svg",
+          "width": 1120,
+          "height": 480,
+          "positions": {
+            "A": "M40 40H640V440.0H40Z",
+            "B": "M760 40H1080V440.0H760Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "name": "Building 4",
+      "phase": "P1",
+      "kind": "apartments",
+      "floors": 10,
+      "floorLabels": {
+        "0": "G"
+      },
+      "plates": [
+        {
+          "floors": [
+            1,
+            8
+          ],
+          "image": "plans/plate-typical.svg",
+          "width": 1120,
+          "height": 480,
+          "positions": {
+            "01": "M40 40H420V220.0H40Z",
+            "02": "M420 40H640V220.0H420Z",
+            "03": "M760 40H1080V220.0H760Z",
+            "04": "M40 260.0H360V440.0H40Z",
+            "05": "M360 260.0H640V440.0H360Z",
+            "06": "M760 260.0H1080V440.0H760Z"
+          }
+        },
+        {
+          "floors": [
+            9,
+            9
+          ],
+          "image": "plans/plate-penthouse.svg",
+          "width": 1120,
+          "height": 480,
+          "positions": {
+            "A": "M40 40H640V440.0H40Z",
+            "B": "M760 40H1080V440.0H760Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "name": "Building 5",
+      "phase": "P1",
+      "kind": "apartments",
+      "floors": 12,
+      "floorLabels": {
+        "0": "G"
+      },
+      "plates": [
+        {
+          "floors": [
+            1,
+            10
+          ],
+          "image": "plans/plate-typical.svg",
+          "width": 1120,
+          "height": 480,
+          "positions": {
+            "01": "M40 40H420V220.0H40Z",
+            "02": "M420 40H640V220.0H420Z",
+            "03": "M760 40H1080V220.0H760Z",
+            "04": "M40 260.0H360V440.0H40Z",
+            "05": "M360 260.0H640V440.0H360Z",
+            "06": "M760 260.0H1080V440.0H760Z"
+          }
+        },
+        {
+          "floors": [
+            11,
+            11
+          ],
+          "image": "plans/plate-penthouse.svg",
+          "width": 1120,
+          "height": 480,
+          "positions": {
+            "A": "M40 40H640V440.0H40Z",
+            "B": "M760 40H1080V440.0H760Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "name": "Building 6",
+      "phase": "P1",
+      "kind": "apartments",
+      "floors": 10,
+      "floorLabels": {
+        "0": "G"
+      },
+      "plates": [
+        {
+          "floors": [
+            1,
+            8
+          ],
+          "image": "plans/plate-typical.svg",
+          "width": 1120,
+          "height": 480,
+          "positions": {
+            "01": "M40 40H420V220.0H40Z",
+            "02": "M420 40H640V220.0H420Z",
+            "03": "M760 40H1080V220.0H760Z",
+            "04": "M40 260.0H360V440.0H40Z",
+            "05": "M360 260.0H640V440.0H360Z",
+            "06": "M760 260.0H1080V440.0H760Z"
+          }
+        },
+        {
+          "floors": [
+            9,
+            9
+          ],
+          "image": "plans/plate-penthouse.svg",
+          "width": 1120,
+          "height": 480,
+          "positions": {
+            "A": "M40 40H640V440.0H40Z",
+            "B": "M760 40H1080V440.0H760Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "L1",
+      "name": "Lagoon Tower 1",
+      "phase": "P3",
+      "kind": "apartments",
+      "floors": 24,
+      "plates": []
+    },
+    {
+      "id": "L2",
+      "name": "Lagoon Tower 2",
+      "phase": "P3",
+      "kind": "apartments",
+      "floors": 20,
+      "plates": []
+    },
+    {
+      "id": "V01",
+      "name": "Villa 01",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V02",
+      "name": "Villa 02",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V03",
+      "name": "Villa 03",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V04",
+      "name": "Villa 04",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V05",
+      "name": "Villa 05",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V06",
+      "name": "Villa 06",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V07",
+      "name": "Villa 07",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V08",
+      "name": "Villa 08",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V09",
+      "name": "Villa 09",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V10",
+      "name": "Villa 10",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V11",
+      "name": "Villa 11",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V12",
+      "name": "Villa 12",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V13",
+      "name": "Villa 13",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V14",
+      "name": "Villa 14",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V15",
+      "name": "Villa 15",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V16",
+      "name": "Villa 16",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V17",
+      "name": "Villa 17",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V18",
+      "name": "Villa 18",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V19",
+      "name": "Villa 19",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V20",
+      "name": "Villa 20",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V21",
+      "name": "Villa 21",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V22",
+      "name": "Villa 22",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V23",
+      "name": "Villa 23",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V24",
+      "name": "Villa 24",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V25",
+      "name": "Villa 25",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V26",
+      "name": "Villa 26",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V27",
+      "name": "Villa 27",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V28",
+      "name": "Villa 28",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V29",
+      "name": "Villa 29",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V30",
+      "name": "Villa 30",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V31",
+      "name": "Villa 31",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V32",
+      "name": "Villa 32",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V33",
+      "name": "Villa 33",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V34",
+      "name": "Villa 34",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V35",
+      "name": "Villa 35",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V36",
+      "name": "Villa 36",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V37",
+      "name": "Villa 37",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V38",
+      "name": "Villa 38",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V39",
+      "name": "Villa 39",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V40",
+      "name": "Villa 40",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V41",
+      "name": "Villa 41",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V42",
+      "name": "Villa 42",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V43",
+      "name": "Villa 43",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V44",
+      "name": "Villa 44",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V45",
+      "name": "Villa 45",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V46",
+      "name": "Villa 46",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V47",
+      "name": "Villa 47",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V48",
+      "name": "Villa 48",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V49",
+      "name": "Villa 49",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V50",
+      "name": "Villa 50",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V51",
+      "name": "Villa 51",
+      "phase": "P2",
+      "kind": "villa"
+    },
+    {
+      "id": "V52",
+      "name": "Villa 52",
+      "phase": "P2",
+      "kind": "villa"
+    }
+  ],
+  "amenities": [
+    {
+      "id": "clubhouse",
+      "name": "Clubhouse",
+      "category": "leisure",
+      "description": "Residents' lounge, gym and kids' club."
+    },
+    {
+      "id": "pool",
+      "name": "Pool garden",
+      "category": "leisure",
+      "description": "25 m lap pool and sun deck."
+    },
+    {
+      "id": "park",
+      "name": "Central park and lagoon",
+      "category": "park",
+      "description": "Lagoon, jogging loop and shaded lawns."
+    },
+    {
+      "id": "school",
+      "name": "International school",
+      "category": "education",
+      "description": "Nursery to Grade 12 campus."
+    },
+    {
+      "id": "retail",
+      "name": "Retail promenade",
+      "category": "retail",
+      "description": "Supermarket, cafes and daily services."
+    }
+  ],
+  "unitTypes": [
+    {
+      "id": "1BR",
+      "label": "1 bedroom apartment",
+      "bedrooms": 1,
+      "plan": "plans/type-1BR.svg"
+    },
+    {
+      "id": "2BR",
+      "label": "2 bedroom apartment",
+      "bedrooms": 2,
+      "plan": "plans/type-2BR.svg"
+    },
+    {
+      "id": "3BR",
+      "label": "3 bedroom apartment",
+      "bedrooms": 3,
+      "plan": "plans/type-3BR.svg"
+    },
+    {
+      "id": "PH",
+      "label": "4 bedroom penthouse",
+      "bedrooms": 4,
+      "plan": "plans/type-PH.svg"
+    },
+    {
+      "id": "V4",
+      "label": "4 bedroom villa",
+      "bedrooms": 4,
+      "plan": "plans/type-V4.svg"
+    },
+    {
+      "id": "V5",
+      "label": "5 bedroom villa",
+      "bedrooms": 5,
+      "plan": "plans/type-V5.svg"
+    }
+  ],
+  "availability": {
+    "url": "units.csv",
+    "pollSeconds": 60
+  },
+  "enquiry": {
+    "mode": "demo"
+  },
+  "kiosk": {
+    "idleSeconds": 90
+  }
+}

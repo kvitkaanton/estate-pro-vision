@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 480" width="1120" height="480">
+<rect width="100%" height="100%" fill="#F7F5F1"/>
+<rect x="40" y="40" width="1040.0" height="400.0" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="6"/>
+<rect x="40" y="220.0" width="1040.0" height="40.0" fill="#ECE8E1"/>
+<rect x="640" y="40" width="120" height="400.0" fill="#D9D4CB" stroke="#2B2B2B" stroke-width="3"/>
+<text x="700" y="245.0" font-family="Helvetica,Arial" font-size="15" text-anchor="middle" fill="#6B665E">CORE</text>
+<rect x="40" y="40" width="600" height="400.0" fill="none" stroke="#2B2B2B" stroke-width="4"/>
+<rect x="48" y="40" width="584" height="32.0" fill="#E7EEF2" stroke="#9AAAB4" stroke-width="2"/>
+<line x1="340.0" y1="72.0" x2="340.0" y2="240.0" stroke="#8D877E" stroke-width="2"/>
+<rect x="760" y="40" width="320" height="400.0" fill="none" stroke="#2B2B2B" stroke-width="4"/>
+<rect x="768" y="40" width="304" height="32.0" fill="#E7EEF2" stroke="#9AAAB4" stroke-width="2"/>
+<line x1="920.0" y1="72.0" x2="920.0" y2="240.0" stroke="#8D877E" stroke-width="2"/>
+<text x="40" y="26" font-family="Helvetica,Arial" font-size="18" fill="#2B2B2B">Penthouse floor</text>
+<g transform="translate(1070 26)"><circle r="16" fill="none" stroke="#2B2B2B" stroke-width="2"/><path d="M0 -13 L5 4 L0 0 L-5 4Z" fill="#2B2B2B"/><text y="-20" font-family="Helvetica,Arial" font-size="13" text-anchor="middle">N</text></g>
+</svg>

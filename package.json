@@ -1,0 +1,32 @@
+{
+  "name": "estate-pro-vision",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Visense Studio Estate Pro Vision: interactive masterplan and unit selector engine",
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-project.mjs",
+    "dev": "npm run sync && vite",
+    "build": "npm run sync && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "project:build": "python3 tools/build_project.py",
+    "smoke": "python3 tools/smoke_test.py",
+    "demo:make": "python3 tools/demo-scene/make_demo.py",
+    "demo:render": "python3 tools/demo-scene/render.py"
+  },
+  "dependencies": {
+    "papaparse": "^5.5.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/papaparse": "^5.3.16",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "three": "^0.187.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2"
+  }
+}

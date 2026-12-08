@@ -1,0 +1,8 @@
+node_modules/
+dist/
+public/projects/
+*.log
+.DS_Store
+__pycache__/
+# heavy source passes stay out of git; keep only the small demo masks
+projects/*/source/beauty/

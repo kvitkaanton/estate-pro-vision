@@ -1,0 +1,359 @@
+unit_id,building,floor,position,type,bedrooms,area,plot_area,price,status,view,orientation
+B01-0101,B01,1,01,3BR,3,157,,2790000,sold,Community,North
+B01-0102,B01,1,02,1BR,1,91,,1615000,sold,Community,North
+B01-0103,B01,1,03,2BR,2,132,,2345000,sold,Community,North
+B01-0104,B01,1,04,2BR,2,132,,2345000,available,Pool garden,South
+B01-0105,B01,1,05,1BR,1,116,,2060000,sold,Pool garden,South
+B01-0106,B01,1,06,2BR,2,132,,2345000,sold,Pool garden,South
+B01-0201,B01,2,01,3BR,3,157,,2830000,reserved,Community,North
+B01-0202,B01,2,02,1BR,1,91,,1640000,reserved,Community,North
+B01-0203,B01,2,03,2BR,2,132,,2380000,available,Community,North
+B01-0204,B01,2,04,2BR,2,132,,2380000,sold,Pool garden,South
+B01-0205,B01,2,05,1BR,1,116,,2090000,available,Pool garden,South
+B01-0206,B01,2,06,2BR,2,132,,2380000,available,Pool garden,South
+B01-0301,B01,3,01,3BR,3,157,,2870000,available,Community,North
+B01-0302,B01,3,02,1BR,1,91,,1665000,reserved,Community,North
+B01-0303,B01,3,03,2BR,2,132,,2415000,sold,Community,North
+B01-0304,B01,3,04,2BR,2,132,,2415000,reserved,Pool garden,South
+B01-0305,B01,3,05,1BR,1,116,,2120000,sold,Pool garden,South
+B01-0306,B01,3,06,2BR,2,132,,2415000,available,Pool garden,South
+B01-0401,B01,4,01,3BR,3,157,,2910000,sold,Community,North
+B01-0402,B01,4,02,1BR,1,91,,1690000,available,Community,North
+B01-0403,B01,4,03,2BR,2,132,,2450000,available,Community,North
+B01-0404,B01,4,04,2BR,2,132,,2450000,available,Pool garden,South
+B01-0405,B01,4,05,1BR,1,116,,2150000,sold,Pool garden,South
+B01-0406,B01,4,06,2BR,2,132,,2450000,sold,Pool garden,South
+B01-0501,B01,5,01,3BR,3,157,,2955000,available,Community,North
+B01-0502,B01,5,02,1BR,1,91,,1710000,available,Community,North
+B01-0503,B01,5,03,2BR,2,132,,2485000,available,Community,North
+B01-0504,B01,5,04,2BR,2,132,,2485000,available,Pool garden,South
+B01-0505,B01,5,05,1BR,1,116,,2180000,sold,Pool garden,South
+B01-0506,B01,5,06,2BR,2,132,,2485000,sold,Pool garden,South
+B01-0601,B01,6,01,3BR,3,157,,2995000,sold,Community,North
+B01-0602,B01,6,02,1BR,1,91,,1735000,reserved,Community,North
+B01-0603,B01,6,03,2BR,2,132,,2520000,sold,Community,North
+B01-0604,B01,6,04,2BR,2,132,,2520000,sold,Pool garden,South
+B01-0605,B01,6,05,1BR,1,116,,2215000,available,Pool garden,South
+B01-0606,B01,6,06,2BR,2,132,,2520000,available,Pool garden,South
+B01-0701,B01,7,01,3BR,3,157,,3035000,reserved,Community,North
+B01-0702,B01,7,02,1BR,1,91,,1760000,sold,Community,North
+B01-0703,B01,7,03,2BR,2,132,,2555000,available,Community,North
+B01-0704,B01,7,04,2BR,2,132,,2555000,sold,Pool garden,South
+B01-0705,B01,7,05,1BR,1,116,,2245000,sold,Pool garden,South
+B01-0706,B01,7,06,2BR,2,132,,2555000,sold,Pool garden,South
+B01-08A,B01,8,A,PH,4,442,,10395000,reserved,Pool garden,Dual aspect
+B01-08B,B01,8,B,PH,4,236,,5550000,sold,Pool garden,Dual aspect
+B02-0101,B02,1,01,3BR,3,157,,2790000,sold,Community,North
+B02-0102,B02,1,02,1BR,1,91,,1615000,sold,Community,North
+B02-0103,B02,1,03,2BR,2,132,,2345000,available,Community,North
+B02-0104,B02,1,04,2BR,2,132,,2345000,reserved,Pool garden,South
+B02-0105,B02,1,05,1BR,1,116,,2060000,sold,Pool garden,South
+B02-0106,B02,1,06,2BR,2,132,,2345000,available,Pool garden,South
+B02-0201,B02,2,01,3BR,3,157,,2830000,sold,Community,North
+B02-0202,B02,2,02,1BR,1,91,,1640000,sold,Community,North
+B02-0203,B02,2,03,2BR,2,132,,2380000,available,Community,North
+B02-0204,B02,2,04,2BR,2,132,,2380000,sold,Pool garden,South
+B02-0205,B02,2,05,1BR,1,116,,2090000,sold,Pool garden,South
+B02-0206,B02,2,06,2BR,2,132,,2380000,sold,Pool garden,South
+B02-0301,B02,3,01,3BR,3,157,,2870000,sold,Community,North
+B02-0302,B02,3,02,1BR,1,91,,1665000,sold,Community,North
+B02-0303,B02,3,03,2BR,2,132,,2415000,sold,Community,North
+B02-0304,B02,3,04,2BR,2,132,,2415000,available,Pool garden,South
+B02-0305,B02,3,05,1BR,1,116,,2120000,available,Pool garden,South
+B02-0306,B02,3,06,2BR,2,132,,2415000,sold,Pool garden,South
+B02-0401,B02,4,01,3BR,3,157,,2910000,reserved,Community,North
+B02-0402,B02,4,02,1BR,1,91,,1690000,sold,Community,North
+B02-0403,B02,4,03,2BR,2,132,,2450000,sold,Community,North
+B02-0404,B02,4,04,2BR,2,132,,2450000,sold,Pool garden,South
+B02-0405,B02,4,05,1BR,1,116,,2150000,available,Pool garden,South
+B02-0406,B02,4,06,2BR,2,132,,2450000,reserved,Pool garden,South
+B02-0501,B02,5,01,3BR,3,157,,2955000,sold,Community,North
+B02-0502,B02,5,02,1BR,1,91,,1710000,sold,Community,North
+B02-0503,B02,5,03,2BR,2,132,,2485000,available,Community,North
+B02-0504,B02,5,04,2BR,2,132,,2485000,available,Pool garden,South
+B02-0505,B02,5,05,1BR,1,116,,2180000,sold,Pool garden,South
+B02-0506,B02,5,06,2BR,2,132,,2485000,reserved,Pool garden,South
+B02-0601,B02,6,01,3BR,3,157,,2995000,reserved,Community,North
+B02-0602,B02,6,02,1BR,1,91,,1735000,sold,Community,North
+B02-0603,B02,6,03,2BR,2,132,,2520000,available,Community,North
+B02-0604,B02,6,04,2BR,2,132,,2520000,sold,Pool garden,South
+B02-0605,B02,6,05,1BR,1,116,,2215000,sold,Pool garden,South
+B02-0606,B02,6,06,2BR,2,132,,2520000,available,Pool garden,South
+B02-0701,B02,7,01,3BR,3,157,,3035000,sold,Community,North
+B02-0702,B02,7,02,1BR,1,91,,1760000,sold,Community,North
+B02-0703,B02,7,03,2BR,2,132,,2555000,sold,Community,North
+B02-0704,B02,7,04,2BR,2,132,,2555000,sold,Pool garden,South
+B02-0705,B02,7,05,1BR,1,116,,2245000,reserved,Pool garden,South
+B02-0706,B02,7,06,2BR,2,132,,2555000,reserved,Pool garden,South
+B02-0801,B02,8,01,3BR,3,157,,3075000,sold,Community,North
+B02-0802,B02,8,02,1BR,1,91,,1785000,sold,Community,North
+B02-0803,B02,8,03,2BR,2,132,,2585000,sold,Community,North
+B02-0804,B02,8,04,2BR,2,132,,2585000,available,Pool garden,South
+B02-0805,B02,8,05,1BR,1,116,,2275000,sold,Pool garden,South
+B02-0806,B02,8,06,2BR,2,132,,2585000,sold,Pool garden,South
+B02-0901,B02,9,01,3BR,3,157,,3120000,sold,Community,North
+B02-0902,B02,9,02,1BR,1,91,,1805000,available,Community,North
+B02-0903,B02,9,03,2BR,2,132,,2620000,available,Community,North
+B02-0904,B02,9,04,2BR,2,132,,2620000,reserved,Pool garden,South
+B02-0905,B02,9,05,1BR,1,116,,2305000,available,Pool garden,South
+B02-0906,B02,9,06,2BR,2,132,,2620000,available,Pool garden,South
+B02-10A,B02,10,A,PH,4,442,,10675000,sold,Pool garden,Dual aspect
+B02-10B,B02,10,B,PH,4,236,,5700000,available,Pool garden,Dual aspect
+B03-0101,B03,1,01,3BR,3,157,,2955000,sold,Lagoon,North
+B03-0102,B03,1,02,1BR,1,91,,1715000,available,Lagoon,North
+B03-0103,B03,1,03,2BR,2,132,,2485000,available,Lagoon,North
+B03-0104,B03,1,04,2BR,2,132,,2485000,available,Pool garden,South
+B03-0105,B03,1,05,1BR,1,116,,2185000,reserved,Pool garden,South
+B03-0106,B03,1,06,2BR,2,132,,2485000,available,Pool garden,South
+B03-0201,B03,2,01,3BR,3,157,,3000000,available,Lagoon,North
+B03-0202,B03,2,02,1BR,1,91,,1740000,available,Lagoon,North
+B03-0203,B03,2,03,2BR,2,132,,2520000,available,Lagoon,North
+B03-0204,B03,2,04,2BR,2,132,,2520000,sold,Pool garden,South
+B03-0205,B03,2,05,1BR,1,116,,2215000,sold,Pool garden,South
+B03-0206,B03,2,06,2BR,2,132,,2520000,available,Pool garden,South
+B03-0301,B03,3,01,3BR,3,157,,3045000,sold,Lagoon,North
+B03-0302,B03,3,02,1BR,1,91,,1765000,available,Lagoon,North
+B03-0303,B03,3,03,2BR,2,132,,2560000,reserved,Lagoon,North
+B03-0304,B03,3,04,2BR,2,132,,2560000,reserved,Pool garden,South
+B03-0305,B03,3,05,1BR,1,116,,2250000,sold,Pool garden,South
+B03-0306,B03,3,06,2BR,2,132,,2560000,sold,Pool garden,South
+B03-0401,B03,4,01,3BR,3,157,,3085000,available,Lagoon,North
+B03-0402,B03,4,02,1BR,1,91,,1790000,available,Lagoon,North
+B03-0403,B03,4,03,2BR,2,132,,2595000,sold,Lagoon,North
+B03-0404,B03,4,04,2BR,2,132,,2595000,available,Pool garden,South
+B03-0405,B03,4,05,1BR,1,116,,2280000,sold,Pool garden,South
+B03-0406,B03,4,06,2BR,2,132,,2595000,available,Pool garden,South
+B03-0501,B03,5,01,3BR,3,157,,3130000,available,Lagoon,North
+B03-0502,B03,5,02,1BR,1,91,,1815000,available,Lagoon,North
+B03-0503,B03,5,03,2BR,2,132,,2630000,available,Lagoon,North
+B03-0504,B03,5,04,2BR,2,132,,2630000,available,Pool garden,South
+B03-0505,B03,5,05,1BR,1,116,,2315000,sold,Pool garden,South
+B03-0506,B03,5,06,2BR,2,132,,2630000,sold,Pool garden,South
+B03-0601,B03,6,01,3BR,3,157,,3175000,available,Lagoon,North
+B03-0602,B03,6,02,1BR,1,91,,1840000,available,Lagoon,North
+B03-0603,B03,6,03,2BR,2,132,,2670000,available,Lagoon,North
+B03-0604,B03,6,04,2BR,2,132,,2670000,available,Pool garden,South
+B03-0605,B03,6,05,1BR,1,116,,2345000,available,Pool garden,South
+B03-0606,B03,6,06,2BR,2,132,,2670000,sold,Pool garden,South
+B03-0701,B03,7,01,3BR,3,157,,3220000,sold,Lagoon,North
+B03-0702,B03,7,02,1BR,1,91,,1865000,available,Lagoon,North
+B03-0703,B03,7,03,2BR,2,132,,2705000,available,Lagoon,North
+B03-0704,B03,7,04,2BR,2,132,,2705000,available,Pool garden,South
+B03-0705,B03,7,05,1BR,1,116,,2380000,available,Pool garden,South
+B03-0706,B03,7,06,2BR,2,132,,2705000,sold,Pool garden,South
+B03-08A,B03,8,A,PH,4,442,,11020000,available,Pool garden,Dual aspect
+B03-08B,B03,8,B,PH,4,236,,5885000,available,Pool garden,Dual aspect
+B04-0101,B04,1,01,3BR,3,157,,2790000,available,Community,North
+B04-0102,B04,1,02,1BR,1,91,,1615000,available,Community,North
+B04-0103,B04,1,03,2BR,2,132,,2345000,sold,Community,North
+B04-0104,B04,1,04,2BR,2,132,,2345000,sold,Community,South
+B04-0105,B04,1,05,1BR,1,116,,2060000,available,Community,South
+B04-0106,B04,1,06,2BR,2,132,,2345000,sold,Community,South
+B04-0201,B04,2,01,3BR,3,157,,2830000,sold,Community,North
+B04-0202,B04,2,02,1BR,1,91,,1640000,sold,Community,North
+B04-0203,B04,2,03,2BR,2,132,,2380000,sold,Community,North
+B04-0204,B04,2,04,2BR,2,132,,2380000,available,Community,South
+B04-0205,B04,2,05,1BR,1,116,,2090000,sold,Community,South
+B04-0206,B04,2,06,2BR,2,132,,2380000,sold,Community,South
+B04-0301,B04,3,01,3BR,3,157,,2870000,sold,Community,North
+B04-0302,B04,3,02,1BR,1,91,,1665000,available,Community,North
+B04-0303,B04,3,03,2BR,2,132,,2415000,sold,Community,North
+B04-0304,B04,3,04,2BR,2,132,,2415000,sold,Community,South
+B04-0305,B04,3,05,1BR,1,116,,2120000,sold,Community,South
+B04-0306,B04,3,06,2BR,2,132,,2415000,sold,Community,South
+B04-0401,B04,4,01,3BR,3,157,,2910000,sold,Community,North
+B04-0402,B04,4,02,1BR,1,91,,1690000,sold,Community,North
+B04-0403,B04,4,03,2BR,2,132,,2450000,available,Community,North
+B04-0404,B04,4,04,2BR,2,132,,2450000,reserved,Community,South
+B04-0405,B04,4,05,1BR,1,116,,2150000,available,Community,South
+B04-0406,B04,4,06,2BR,2,132,,2450000,sold,Community,South
+B04-0501,B04,5,01,3BR,3,157,,2955000,sold,Community,North
+B04-0502,B04,5,02,1BR,1,91,,1710000,sold,Community,North
+B04-0503,B04,5,03,2BR,2,132,,2485000,sold,Community,North
+B04-0504,B04,5,04,2BR,2,132,,2485000,reserved,Community,South
+B04-0505,B04,5,05,1BR,1,116,,2180000,available,Community,South
+B04-0506,B04,5,06,2BR,2,132,,2485000,sold,Community,South
+B04-0601,B04,6,01,3BR,3,157,,2995000,sold,Community,North
+B04-0602,B04,6,02,1BR,1,91,,1735000,sold,Community,North
+B04-0603,B04,6,03,2BR,2,132,,2520000,available,Community,North
+B04-0604,B04,6,04,2BR,2,132,,2520000,sold,Community,South
+B04-0605,B04,6,05,1BR,1,116,,2215000,sold,Community,South
+B04-0606,B04,6,06,2BR,2,132,,2520000,available,Community,South
+B04-0701,B04,7,01,3BR,3,157,,3035000,sold,Community,North
+B04-0702,B04,7,02,1BR,1,91,,1760000,available,Community,North
+B04-0703,B04,7,03,2BR,2,132,,2555000,sold,Community,North
+B04-0704,B04,7,04,2BR,2,132,,2555000,available,Community,South
+B04-0705,B04,7,05,1BR,1,116,,2245000,available,Community,South
+B04-0706,B04,7,06,2BR,2,132,,2555000,sold,Community,South
+B04-0801,B04,8,01,3BR,3,157,,3075000,sold,Community,North
+B04-0802,B04,8,02,1BR,1,91,,1785000,available,Community,North
+B04-0803,B04,8,03,2BR,2,132,,2585000,sold,Community,North
+B04-0804,B04,8,04,2BR,2,132,,2585000,available,Community,South
+B04-0805,B04,8,05,1BR,1,116,,2275000,sold,Community,South
+B04-0806,B04,8,06,2BR,2,132,,2585000,available,Community,South
+B04-09A,B04,9,A,PH,4,442,,10535000,sold,Community,Dual aspect
+B04-09B,B04,9,B,PH,4,236,,5625000,sold,Community,Dual aspect
+B05-0101,B05,1,01,3BR,3,157,,2790000,reserved,Community,North
+B05-0102,B05,1,02,1BR,1,91,,1615000,sold,Community,North
+B05-0103,B05,1,03,2BR,2,132,,2345000,sold,Community,North
+B05-0104,B05,1,04,2BR,2,132,,2345000,sold,Community,South
+B05-0105,B05,1,05,1BR,1,116,,2060000,sold,Community,South
+B05-0106,B05,1,06,2BR,2,132,,2345000,available,Community,South
+B05-0201,B05,2,01,3BR,3,157,,2830000,available,Community,North
+B05-0202,B05,2,02,1BR,1,91,,1640000,reserved,Community,North
+B05-0203,B05,2,03,2BR,2,132,,2380000,reserved,Community,North
+B05-0204,B05,2,04,2BR,2,132,,2380000,sold,Community,South
+B05-0205,B05,2,05,1BR,1,116,,2090000,available,Community,South
+B05-0206,B05,2,06,2BR,2,132,,2380000,sold,Community,South
+B05-0301,B05,3,01,3BR,3,157,,2870000,available,Community,North
+B05-0302,B05,3,02,1BR,1,91,,1665000,available,Community,North
+B05-0303,B05,3,03,2BR,2,132,,2415000,available,Community,North
+B05-0304,B05,3,04,2BR,2,132,,2415000,available,Community,South
+B05-0305,B05,3,05,1BR,1,116,,2120000,sold,Community,South
+B05-0306,B05,3,06,2BR,2,132,,2415000,available,Community,South
+B05-0401,B05,4,01,3BR,3,157,,2910000,available,Community,North
+B05-0402,B05,4,02,1BR,1,91,,1690000,available,Community,North
+B05-0403,B05,4,03,2BR,2,132,,2450000,reserved,Community,North
+B05-0404,B05,4,04,2BR,2,132,,2450000,available,Community,South
+B05-0405,B05,4,05,1BR,1,116,,2150000,available,Community,South
+B05-0406,B05,4,06,2BR,2,132,,2450000,available,Community,South
+B05-0501,B05,5,01,3BR,3,157,,2955000,available,Community,North
+B05-0502,B05,5,02,1BR,1,91,,1710000,reserved,Community,North
+B05-0503,B05,5,03,2BR,2,132,,2485000,sold,Community,North
+B05-0504,B05,5,04,2BR,2,132,,2485000,available,Community,South
+B05-0505,B05,5,05,1BR,1,116,,2180000,available,Community,South
+B05-0506,B05,5,06,2BR,2,132,,2485000,available,Community,South
+B05-0601,B05,6,01,3BR,3,157,,2995000,sold,Community,North
+B05-0602,B05,6,02,1BR,1,91,,1735000,available,Community,North
+B05-0603,B05,6,03,2BR,2,132,,2520000,available,Community,North
+B05-0604,B05,6,04,2BR,2,132,,2520000,available,Community,South
+B05-0605,B05,6,05,1BR,1,116,,2215000,sold,Community,South
+B05-0606,B05,6,06,2BR,2,132,,2520000,sold,Community,South
+B05-0701,B05,7,01,3BR,3,157,,3035000,sold,Community,North
+B05-0702,B05,7,02,1BR,1,91,,1760000,available,Community,North
+B05-0703,B05,7,03,2BR,2,132,,2555000,sold,Community,North
+B05-0704,B05,7,04,2BR,2,132,,2555000,sold,Community,South
+B05-0705,B05,7,05,1BR,1,116,,2245000,available,Community,South
+B05-0706,B05,7,06,2BR,2,132,,2555000,sold,Community,South
+B05-0801,B05,8,01,3BR,3,157,,3075000,available,Community,North
+B05-0802,B05,8,02,1BR,1,91,,1785000,available,Community,North
+B05-0803,B05,8,03,2BR,2,132,,2585000,available,Community,North
+B05-0804,B05,8,04,2BR,2,132,,2585000,sold,Community,South
+B05-0805,B05,8,05,1BR,1,116,,2275000,available,Community,South
+B05-0806,B05,8,06,2BR,2,132,,2585000,available,Community,South
+B05-0901,B05,9,01,3BR,3,157,,3120000,sold,Community,North
+B05-0902,B05,9,02,1BR,1,91,,1805000,available,Community,North
+B05-0903,B05,9,03,2BR,2,132,,2620000,sold,Community,North
+B05-0904,B05,9,04,2BR,2,132,,2620000,sold,Community,South
+B05-0905,B05,9,05,1BR,1,116,,2305000,sold,Community,South
+B05-0906,B05,9,06,2BR,2,132,,2620000,sold,Community,South
+B05-1001,B05,10,01,3BR,3,157,,3160000,reserved,Community,North
+B05-1002,B05,10,02,1BR,1,91,,1830000,available,Community,North
+B05-1003,B05,10,03,2BR,2,132,,2655000,available,Community,North
+B05-1004,B05,10,04,2BR,2,132,,2655000,reserved,Community,South
+B05-1005,B05,10,05,1BR,1,116,,2335000,sold,Community,South
+B05-1006,B05,10,06,2BR,2,132,,2655000,sold,Community,South
+B05-11A,B05,11,A,PH,4,442,,10815000,sold,Community,Dual aspect
+B05-11B,B05,11,B,PH,4,236,,5775000,sold,Community,Dual aspect
+B06-0101,B06,1,01,3BR,3,157,,2955000,available,Lagoon,North
+B06-0102,B06,1,02,1BR,1,91,,1715000,available,Lagoon,North
+B06-0103,B06,1,03,2BR,2,132,,2485000,available,Lagoon,North
+B06-0104,B06,1,04,2BR,2,132,,2485000,reserved,Lagoon,South
+B06-0105,B06,1,05,1BR,1,116,,2185000,available,Lagoon,South
+B06-0106,B06,1,06,2BR,2,132,,2485000,available,Lagoon,South
+B06-0201,B06,2,01,3BR,3,157,,3000000,available,Lagoon,North
+B06-0202,B06,2,02,1BR,1,91,,1740000,available,Lagoon,North
+B06-0203,B06,2,03,2BR,2,132,,2520000,available,Lagoon,North
+B06-0204,B06,2,04,2BR,2,132,,2520000,sold,Lagoon,South
+B06-0205,B06,2,05,1BR,1,116,,2215000,sold,Lagoon,South
+B06-0206,B06,2,06,2BR,2,132,,2520000,reserved,Lagoon,South
+B06-0301,B06,3,01,3BR,3,157,,3045000,available,Lagoon,North
+B06-0302,B06,3,02,1BR,1,91,,1765000,available,Lagoon,North
+B06-0303,B06,3,03,2BR,2,132,,2560000,available,Lagoon,North
+B06-0304,B06,3,04,2BR,2,132,,2560000,available,Lagoon,South
+B06-0305,B06,3,05,1BR,1,116,,2250000,available,Lagoon,South
+B06-0306,B06,3,06,2BR,2,132,,2560000,available,Lagoon,South
+B06-0401,B06,4,01,3BR,3,157,,3085000,reserved,Lagoon,North
+B06-0402,B06,4,02,1BR,1,91,,1790000,available,Lagoon,North
+B06-0403,B06,4,03,2BR,2,132,,2595000,reserved,Lagoon,North
+B06-0404,B06,4,04,2BR,2,132,,2595000,available,Lagoon,South
+B06-0405,B06,4,05,1BR,1,116,,2280000,reserved,Lagoon,South
+B06-0406,B06,4,06,2BR,2,132,,2595000,sold,Lagoon,South
+B06-0501,B06,5,01,3BR,3,157,,3130000,available,Lagoon,North
+B06-0502,B06,5,02,1BR,1,91,,1815000,sold,Lagoon,North
+B06-0503,B06,5,03,2BR,2,132,,2630000,available,Lagoon,North
+B06-0504,B06,5,04,2BR,2,132,,2630000,available,Lagoon,South
+B06-0505,B06,5,05,1BR,1,116,,2315000,sold,Lagoon,South
+B06-0506,B06,5,06,2BR,2,132,,2630000,available,Lagoon,South
+B06-0601,B06,6,01,3BR,3,157,,3175000,sold,Lagoon,North
+B06-0602,B06,6,02,1BR,1,91,,1840000,available,Lagoon,North
+B06-0603,B06,6,03,2BR,2,132,,2670000,available,Lagoon,North
+B06-0604,B06,6,04,2BR,2,132,,2670000,sold,Lagoon,South
+B06-0605,B06,6,05,1BR,1,116,,2345000,available,Lagoon,South
+B06-0606,B06,6,06,2BR,2,132,,2670000,available,Lagoon,South
+B06-0701,B06,7,01,3BR,3,157,,3220000,sold,Lagoon,North
+B06-0702,B06,7,02,1BR,1,91,,1865000,available,Lagoon,North
+B06-0703,B06,7,03,2BR,2,132,,2705000,sold,Lagoon,North
+B06-0704,B06,7,04,2BR,2,132,,2705000,sold,Lagoon,South
+B06-0705,B06,7,05,1BR,1,116,,2380000,reserved,Lagoon,South
+B06-0706,B06,7,06,2BR,2,132,,2705000,available,Lagoon,South
+B06-0801,B06,8,01,3BR,3,157,,3260000,available,Lagoon,North
+B06-0802,B06,8,02,1BR,1,91,,1890000,sold,Lagoon,North
+B06-0803,B06,8,03,2BR,2,132,,2740000,available,Lagoon,North
+B06-0804,B06,8,04,2BR,2,132,,2740000,reserved,Lagoon,South
+B06-0805,B06,8,05,1BR,1,116,,2410000,reserved,Lagoon,South
+B06-0806,B06,8,06,2BR,2,132,,2740000,sold,Lagoon,South
+B06-09A,B06,9,A,PH,4,442,,11165000,reserved,Lagoon,Dual aspect
+B06-09B,B06,9,B,PH,4,236,,5965000,sold,Lagoon,Dual aspect
+V01,V01,,,V5,5,410,760,6500000,sold,Community,North
+V02,V02,,,V4,4,320,650,4850000,available,Community,North
+V03,V03,,,V5,5,410,760,6650000,available,Community,North
+V04,V04,,,V4,4,320,650,5000000,available,Community,North
+V05,V05,,,V4,4,320,650,4900000,sold,Community,North
+V06,V06,,,V4,4,320,650,4850000,sold,Community,North
+V07,V07,,,V5,5,410,760,6625000,reserved,Community,North
+V08,V08,,,V4,4,320,650,4975000,sold,Community,North
+V09,V09,,,V4,4,320,650,4875000,available,Community,North
+V10,V10,,,V4,4,320,650,5050000,sold,Community,North
+V11,V11,,,V5,5,410,760,6650000,available,Community,North
+V12,V12,,,V4,4,320,650,4975000,available,Community,North
+V13,V13,,,V5,5,410,760,6575000,sold,Community,North
+V14,V14,,,V5,5,410,760,6630000,available,Community,South
+V15,V15,,,V4,4,320,650,5105000,reserved,Community,South
+V16,V16,,,V5,5,410,760,6705000,available,Community,South
+V17,V17,,,V4,4,320,650,5080000,available,Community,South
+V18,V18,,,V4,4,320,650,5180000,available,Community,South
+V19,V19,,,V4,4,320,650,5155000,available,Community,South
+V20,V20,,,V5,5,410,760,6705000,available,Community,South
+V21,V21,,,V4,4,320,650,5130000,sold,Community,South
+V22,V22,,,V4,4,320,650,5105000,sold,Community,South
+V23,V23,,,V4,4,320,650,5205000,available,Community,South
+V24,V24,,,V5,5,410,760,6830000,available,Community,South
+V25,V25,,,V4,4,320,650,5130000,sold,Community,South
+V26,V26,,,V5,5,410,760,6780000,sold,Community,South
+V27,V27,,,V5,5,410,760,6630000,available,Community,North
+V28,V28,,,V4,4,320,650,5230000,available,Community,North
+V29,V29,,,V5,5,410,760,6630000,available,Community,North
+V30,V30,,,V4,4,320,650,5055000,sold,Community,North
+V31,V31,,,V4,4,320,650,5230000,available,Community,North
+V32,V32,,,V4,4,320,650,5080000,available,Community,North
+V33,V33,,,V5,5,410,760,6655000,available,Community,North
+V34,V34,,,V4,4,320,650,5030000,available,Community,North
+V35,V35,,,V4,4,320,650,5130000,available,Community,North
+V36,V36,,,V4,4,320,650,5180000,sold,Community,North
+V37,V37,,,V5,5,410,760,6830000,available,Community,North
+V38,V38,,,V4,4,320,650,5080000,available,Community,North
+V39,V39,,,V5,5,410,760,6655000,sold,Community,North
+V40,V40,,,V5,5,410,760,6600000,sold,Park,South
+V41,V41,,,V4,4,320,650,4950000,sold,Park,South
+V42,V42,,,V5,5,410,760,6525000,sold,Park,South
+V43,V43,,,V4,4,320,650,4950000,sold,Park,South
+V44,V44,,,V4,4,320,650,4950000,sold,Park,South
+V45,V45,,,V4,4,320,650,5000000,sold,Park,South
+V46,V46,,,V5,5,410,760,6450000,available,Park,South
+V47,V47,,,V4,4,320,650,5025000,available,Park,South
+V48,V48,,,V4,4,320,650,4975000,available,Park,South
+V49,V49,,,V4,4,320,650,5050000,sold,Park,South
+V50,V50,,,V5,5,410,760,6650000,sold,Park,South
+V51,V51,,,V4,4,320,650,4975000,available,Park,South
+V52,V52,,,V5,5,410,760,6500000,sold,Park,South
